@@ -1,0 +1,6 @@
+# Ignore raw and processed data folders
+Dataset/
+Preprocessed/
+Strawberry-DS/
+EDA Plots/
+Results/
