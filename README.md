@@ -1,2 +1,0 @@
-# Strawberry
-Conference-Paper
